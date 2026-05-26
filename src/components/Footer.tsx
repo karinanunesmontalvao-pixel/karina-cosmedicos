@@ -50,7 +50,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           {/* Section Brand Descriptor */}
           <div className="space-y-4 md:col-span-2">
-            <span className="font-serif text-xl font-bold tracking-widest text-[#000000]">KARY COSMÉTICOS</span>
+            <span className="font-serif text-xl font-bold tracking-widest text-gray-500">KARY COSMÉTICOS</span>
             <p className="font-sans text-xs text-gray-500 leading-relaxed max-w-sm">
               Inovação molecular pura projetada sob medida para respeitar a integridade biológica da derme. Rigor dermatológico, formulações limpas e estética conceitual atemporal.
             </p>

@@ -41,7 +41,7 @@ export default function About() {
           </div>
 
           {/* Graphic Side */}
-          <div className="aspect-[4/3] bg-gray-100 overflow-hidden border border-gray-200">
+          <div className="aspect-[4/3] bg-white overflow-hidden border border-gray-200">
             <img
               src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=600&auto=format&fit=crop"
               alt="Aesthetic skincare clinical setup Kary Cosméticos"

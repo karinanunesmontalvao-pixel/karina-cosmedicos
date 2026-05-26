@@ -57,12 +57,12 @@ export default function ProductModal({ product, onClose, onAddToCart }: ProductM
         </button>
 
         {/* Left Side: Product Shot */}
-        <div className="w-full md:w-5/12 bg-gray-100 relative">
+        <div className="w-full md:w-5/12 bg-white relative flex items-center justify-center p-8 border-r border-[#eeeeee]">
           <img
             src={product.image}
             alt={product.name}
             referrerPolicy="no-referrer"
-            className="w-full h-full object-cover min-h-[300px] md:min-h-full grayscale-[10%]"
+            className="max-w-full max-h-[320px] md:max-h-[420px] object-contain grayscale-[10%]"
           />
           <span className="absolute bottom-4 left-4 bg-black text-white font-sans text-xs font-bold uppercase tracking-widest px-3 py-1.5">
             {product.volume}

@@ -29,7 +29,7 @@ export default function Header({
       <div className="w-full bg-[#f2f2f2] py-4 px-4 border-b border-gray-200 flex justify-center items-center">
         <button
           onClick={() => setView("catalogo")}
-          className="text-center font-serif text-3xl font-bold tracking-widest text-[#000000] focus:outline-none cursor-pointer select-none hover:opacity-80 transition-opacity"
+          className="text-center font-serif text-3xl font-bold tracking-widest text-gray-500 focus:outline-none cursor-pointer select-none hover:opacity-80 transition-opacity"
           id="brand-logo-anchor"
         >
           KARY COSMÉTICOS

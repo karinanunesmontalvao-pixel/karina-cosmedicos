@@ -98,12 +98,12 @@ export default function Cart({
                 id={`cart-item-${item.product.id}`}
               >
                 {/* Product Shot */}
-                <div className="w-20 h-20 bg-gray-50 border border-gray-200 shrink-0 overflow-hidden">
+                <div className="w-20 h-20 bg-white border border-gray-200 shrink-0 overflow-hidden flex items-center justify-center p-2">
                   <img
                     src={item.product.image}
                     alt={item.product.name}
                     referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover grayscale-[10%]"
+                    className="max-w-full max-h-full object-contain grayscale-[10%]"
                   />
                 </div>
 

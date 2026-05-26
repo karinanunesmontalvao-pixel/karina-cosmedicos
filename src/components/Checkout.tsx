@@ -121,7 +121,9 @@ export default function Checkout({ cartItems, onClearCart, onGoBack }: CheckoutP
                   {cartItems.map((item) => (
                     <div key={item.product.id} className="p-4 flex items-center justify-between gap-4">
                       <div className="flex items-center gap-3">
-                        <img src={item.product.image} className="w-12 h-12 object-cover border border-gray-200 shrink-0" alt="" referrerPolicy="no-referrer" />
+                        <div className="w-12 h-12 bg-white border border-gray-200 shrink-0 overflow-hidden flex items-center justify-center p-1">
+                          <img src={item.product.image} className="max-w-full max-h-full object-contain" alt="" referrerPolicy="no-referrer" />
+                        </div>
                         <div>
                           <p className="font-serif text-sm font-bold text-black">{item.product.name}</p>
                           <p className="font-sans text-[10px] text-gray-400 uppercase tracking-widest">Qtd: {item.quantity} • Vol: {item.product.volume}</p>

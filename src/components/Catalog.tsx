@@ -149,12 +149,12 @@ export default function Catalog({ onSelectProduct, onAddToCart, onGoToDiagnostic
                 id={`product-card-${product.id}`}
               >
                 {/* Image Container - Strictly sharp edges, no shadow */}
-                <div className="relative aspect-[4/3] bg-gray-100 mb-6 overflow-hidden border border-gray-200">
+                <div className="relative aspect-[4/3] bg-white mb-6 overflow-hidden border border-gray-200 flex items-center justify-center p-6">
                   <img
                     src={product.image}
                     alt={product.name}
                     referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+                    className="max-w-full max-h-full object-contain grayscale-[15%] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
                   />
                   {/* Subtle hover icon indicator */}
                   <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
