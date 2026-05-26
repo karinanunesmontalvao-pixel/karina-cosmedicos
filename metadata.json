@@ -1,0 +1,6 @@
+{
+  "name": "Kary Cosméticos",
+  "description": "Uma experiência luxuosa, minimalista e científica de cuidados com a pele. Oferece alta cosmética de rigor clínico com rotinas personalizadas via Inteligência Artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

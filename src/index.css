@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Bodoni Moda", serif;
+  --font-sans: "Hanken Grotesk", sans-serif;
+}
+
+/* Base customized scrollbars and beautiful styling in line with brand identity */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #f9f9f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a1c1c;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #1a1c1c;
+  font-family: var(--font-sans);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+/* HIGH CONTRAST ACCESSIBILITY SPECIFICATION */
+body.high-contrast {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Reset containers and banners to pure dark */
+body.high-contrast header,
+body.high-contrast main,
+body.high-contrast footer,
+body.high-contrast select,
+body.high-contrast option,
+body.high-contrast input,
+body.high-contrast textarea,
+body.high-contrast .bg-white,
+body.high-contrast .bg-\[white\],
+body.high-contrast .bg-\[\#f9f9f9\],
+body.high-contrast .bg-\[\#f2f2f2\],
+body.high-contrast .bg-\[\#eeeeee\],
+body.high-contrast .bg-\[\#fcfcfc\],
+body.high-contrast .bg-gray-50,
+body.high-contrast .bg-gray-100,
+body.high-contrast #shopping-cart-drawer,
+body.high-contrast #product-detail-modal {
+  background-color: #000000 !important;
+  background: #000000 !important;
+}
+
+/* Forced pure white readability for all type sizes */
+body.high-contrast p,
+body.high-contrast h1,
+body.high-contrast h2,
+body.high-contrast h3,
+body.high-contrast h4,
+body.high-contrast h5,
+body.high-contrast h6,
+body.high-contrast span,
+body.high-contrast label,
+body.high-contrast a,
+body.high-contrast button,
+body.high-contrast li,
+body.high-contrast select,
+body.high-contrast option,
+body.high-contrast input,
+body.high-contrast text,
+body.high-contrast code,
+body.high-contrast .text-black,
+body.high-contrast .text-gray-400,
+body.high-contrast .text-gray-500,
+body.high-contrast .text-gray-600 {
+  color: #ffffff !important;
+}
+
+/* High Contrast strong boundary lines */
+body.high-contrast *,
+body.high-contrast .border,
+body.high-contrast .border-t,
+body.high-contrast .border-b,
+body.high-contrast .border-l,
+body.high-contrast .border-r,
+body.high-contrast .border-gray-100,
+body.high-contrast .border-gray-200,
+body.high-contrast .border-gray-300 {
+  border-color: #ffffff !important;
+}
+
+/* Elegant Solid High-Contrast interactive control states */
+body.high-contrast button,
+body.high-contrast select,
+body.high-contrast input,
+body.high-contrast .bg-black {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff !important;
+}
+
+/* Exclude flat link/navigation/icon buttons from bulky outlines */
+body.high-contrast header nav button,
+body.high-contrast header #contrast-toggle-btn,
+body.high-contrast header #bag-trigger-btn,
+body.high-contrast .close-modal-btn,
+body.high-contrast .nav-link {
+  border: none !important;
+  border-bottom-width: 0px !important;
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+body.high-contrast header nav button:hover,
+body.high-contrast header #contrast-toggle-btn:hover,
+body.high-contrast header #bag-trigger-btn:hover,
+body.high-contrast .close-modal-btn:hover {
+  background-color: transparent !important;
+  background: transparent !important;
+  opacity: 0.75;
+}
+
+/* Highlight hover response within high-contrast rules */
+body.high-contrast button:hover,
+body.high-contrast select:hover,
+body.high-contrast input:focus,
+body.high-contrast .bg-black:hover {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+body.high-contrast button:hover *,
+body.high-contrast .bg-black:hover * {
+  color: #000000 !important;
+}
+
+/* Ensure active tabs stay clearly outlined */
+body.high-contrast .border-transparent {
+  border-color: transparent !important;
+}
+
+body.high-contrast .border-\[\#000000\],
+body.high-contrast .border-black {
+  border-color: #ffffff !important;
+}
+
+/* Frame and isolate product images to facilitate visual alignment */
+body.high-contrast img {
+  border: 2px solid #ffffff !important;
+  filter: contrast(110%);
+}
+
+/* Force dark overlay panels to be almost opaque */
+body.high-contrast .bg-black\/60,
+body.high-contrast .bg-black\/40,
+body.high-contrast .bg-black\/10 {
+  background-color: rgba(0, 0, 0, 0.9) !important;
+}
+
